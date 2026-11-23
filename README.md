@@ -5,7 +5,7 @@
 <h1>Hi 👋, I'm Alex</h1>
 
 <p>
-I'm a 17 years old first year student at Ca'Foscari, focused on advanced algorithms and quantative finance. 
+I'm a 18 years old first year student at Ca'Foscari, focused on advanced algorithms and quantative finance. 
 As an aspiring quant researcher I'm building my foundation in probability, statistic and low level programming, in particular using C.
 <ul>
   <li><b>Backtester in C</b>: event-driven backtesting engine on historical stock data (CSV).</li>
